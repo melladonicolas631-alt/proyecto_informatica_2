@@ -11,9 +11,8 @@
 #define PIN_IN2 13
 #define PIN_ENA 14
 
-// Pines de Direccion (Intercambiados 27 y 26 para corregir sentido fisico)
-#define PIN_IN3 27
-#define PIN_IN4 26
+#define PIN_IN3 26  
+#define PIN_IN4 27
 #define PIN_ENB 25
 
 // Pin LED de estado integrado en placa
